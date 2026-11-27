@@ -52,8 +52,14 @@ document.addEventListener("DOMContentLoaded", () => {
             }
             .cortex-nav-link { font-weight: 800 !important; color: #4338ca !important; }
             @media (max-width: 768px) {
+                .nav-links { position: relative; }
+                .learning-hubs-item { position: static; }
                 .learning-hubs-toggle { font-size: .85rem; }
-                .learning-hubs-menu { width: min(360px, calc(100vw - 1.5rem)); grid-template-columns: 1fr; }
+                .learning-hubs-menu {
+                    box-sizing: border-box; width: min(360px, 100%); grid-template-columns: 1fr;
+                    max-height: 65vh; max-height: 65dvh; overflow-y: auto;
+                }
+                .learning-hubs-menu::before { display: none; }
                 .nav-links .learning-hubs-menu a { white-space: normal; }
             }
         `;
