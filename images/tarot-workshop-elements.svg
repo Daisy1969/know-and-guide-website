@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" width="1200" height="490">
+<title>Four elements and their tarot suits</title>
+<desc>Original illustration: a mountain for Earth and Pentacles, wind lines for Air and Swords, a flame for Fire and Wands, and waves for Water and Cups.</desc>
+<rect width="1200" height="490" rx="24" fill="#172b2d"/>
+<text x="600" y="66" fill="#f6e8c8" font-family="Georgia,serif" font-size="43" text-anchor="middle">Four elements, four ways to read</text>
+<g font-family="Georgia,serif" font-size="38" text-anchor="middle">
+<g transform="translate(35 102)"><rect width="265" height="345" rx="24" fill="#e1d2a7"/><path d="M37 194 111 87l42 59 23-29 52 77z" fill="none" stroke="#4c563b" stroke-width="8" stroke-linejoin="round"/><circle cx="185" cy="76" r="17" fill="#81552e"/><text x="132" y="270" fill="#23322a">Earth</text><text x="132" y="307" fill="#23322a" font-size="25">Pentacles</text></g>
+<g transform="translate(323 102)"><rect width="265" height="345" rx="24" fill="#dce7e3"/><path d="M45 107h123q39 0 39-22 0-19-20-19-11 0-17 10M34 144h180m-161 32h117q34 0 34 21 0 15-19 15" fill="none" stroke="#315759" stroke-width="8" stroke-linecap="round"/><text x="132" y="270" fill="#20383c">Air</text><text x="132" y="307" fill="#20383c" font-size="25">Swords</text></g>
+<g transform="translate(611 102)"><rect width="265" height="345" rx="24" fill="#f1d1b5"/><path d="M130 65c6 50 61 55 61 105a59 59 0 0 1-118 0c0-28 19-44 34-61-1 19 8 24 11 25 14-21 15-48 12-69z" fill="#ad512e"/><path d="M137 144c2 19 24 26 24 47a26 26 0 0 1-52 0c0-18 20-27 28-47z" fill="#fae2ab"/><text x="132" y="270" fill="#572b24">Fire</text><text x="132" y="307" fill="#572b24" font-size="25">Wands</text></g>
+<g transform="translate(899 102)"><rect width="265" height="345" rx="24" fill="#cbdfe4"/><path d="M41 100q30-32 60 0t60 0 60 0M41 144q30-32 60 0t60 0 60 0M41 188q30-32 60 0t60 0 60 0" fill="none" stroke="#326377" stroke-width="8" stroke-linecap="round"/><text x="132" y="270" fill="#244455">Water</text><text x="132" y="307" fill="#244455" font-size="25">Cups</text></g></g></svg>
